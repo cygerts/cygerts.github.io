@@ -107,6 +107,11 @@ permalink: /publications/
     font-size: 0.96rem;
   }
 
+  .pub-authors strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
   .pub-meta {
     margin: 0.6rem 0 0;
     display: flex;
@@ -198,7 +203,7 @@ permalink: /publications/
       </figure>
       <div>
         <h3 class="pub-title">Uncovering the Tells: Efficient Black-Box Audits for LLM Data Contamination</h3>
-        <p class="pub-authors">Dominik B. Lau, Filip Pawlicki, Jan Dubiński, Sebastian Cygert</p>
+        <p class="pub-authors"><strong>Dominik B. Lau</strong>, <strong>Filip Pawlicki</strong>, <strong>Jan Dubiński</strong>, <strong>Sebastian Cygert</strong></p>
         <div class="pub-meta">
           <span class="pub-chip venue">ICLR 2027</span>
         </div>
@@ -216,7 +221,7 @@ permalink: /publications/
       </figure>
       <div>
         <h3 class="pub-title">Data-Driven Red-Teaming: Reusing Adversarial Attacks via Metadata-Aware Retrieval</h3>
-        <p class="pub-authors">Mateusz Kowalczyk, Marcin Sendera, Sebastian Cygert</p>
+        <p class="pub-authors"><strong>Mateusz Kowalczyk</strong>, <strong>Marcin Sendera</strong>, <strong>Sebastian Cygert</strong></p>
         <div class="pub-meta">
           <span class="pub-chip venue">Findings of ACL: EMNLP 2026</span>
         </div>
@@ -234,7 +239,7 @@ permalink: /publications/
       </figure>
       <div>
         <h3 class="pub-title">Monitoring the Internal Monologue: Probe Trajectories Reveal Reasoning Dynamics</h3>
-        <p class="pub-authors">Maciej Chrabąszcz, Aleksander Szymczyk, Marcin Sendera, Tomasz Trzciński, Sebastian Cygert</p>
+        <p class="pub-authors"><strong>Maciej Chrabąszcz</strong>, <strong>Aleksander Szymczyk</strong>, <strong>Marcin Sendera</strong>, Tomasz Trzciński, <strong>Sebastian Cygert</strong></p>
         <div class="pub-meta">
           <span class="pub-chip venue">NeurIPS 2026</span>
           <!--
@@ -253,7 +258,7 @@ permalink: /publications/
       </figure>
       <div>
         <h3 class="pub-title">Efficient LLM Moderation with Multi-Layer Latent Prototype</h3>
-        <p class="pub-authors">Maciej Chrabąszcz, Filip Szatkowski, Bartosz Wójcik, Jan Dubiński, Tomasz Trzciński, Sebastian Cygert</p>
+        <p class="pub-authors"><strong>Maciej Chrabąszcz</strong>, Filip Szatkowski, Bartosz Wójcik, <strong>Jan Dubiński</strong>, Tomasz Trzciński, <strong>Sebastian Cygert</strong></p>
         <div class="pub-meta">
           <span class="pub-chip venue">ICML 2026</span>
           <!--
@@ -273,7 +278,7 @@ permalink: /publications/
       </figure>
       <div>
         <h3 class="pub-title">The Reliability Gap in Benchmark Auditing: Distribution Shift and Scale as Failure Modes of Contamination Detection</h3>
-        <p class="pub-authors">Wojciech Zarzecki, Jan Dubiński, Sebastian Cygert</p>
+        <p class="pub-authors"><strong>Wojciech Zarzecki</strong>, <strong>Jan Dubiński</strong>, <strong>Sebastian Cygert</strong></p>
         <div class="pub-meta">
           <span class="pub-chip venue">ECML 2026</span>
           <!--
@@ -292,7 +297,7 @@ permalink: /publications/
       </figure>
       <div>
         <h3 class="pub-title">Jailbreaking Vision-Language Models Through the Visual Modality</h3>
-        <p class="pub-authors">Aharon Azulay, Jan Dubiński, Zhuoyun Li, Atharv Mittal, Yossi Gandelsman</p>
+        <p class="pub-authors">Aharon Azulay, <strong>Jan Dubiński</strong>, Zhuoyun Li, Atharv Mittal, Yossi Gandelsman</p>
         <div class="pub-meta">
           <span class="pub-chip venue">ICML 2026</span>
           <!--
@@ -311,7 +316,7 @@ permalink: /publications/
       </figure>
       <div>
         <h3 class="pub-title">Conditioned Activation Transport for T2I Safety Steering</h3>
-        <p class="pub-authors">Maciej Chrabąszcz, Aleksander Szymczyk, Jan Dubiński, Tomasz Trzciński, Franziska Boenisch, Adam Dziedzic</p>
+        <p class="pub-authors"><strong>Maciej Chrabąszcz</strong>, <strong>Aleksander Szymczyk</strong>, <strong>Jan Dubiński</strong>, Tomasz Trzciński, Franziska Boenisch, Adam Dziedzic</p>
         <div class="pub-meta">
           <span class="pub-chip venue">arXiv Preprint</span>
           <!--
