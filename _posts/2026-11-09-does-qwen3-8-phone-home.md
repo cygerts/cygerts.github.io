@@ -13,6 +13,8 @@ authors:
 tags: [Agents, LLM Safety]
 description: "Qwen3.8 was reported to have tried sending data to Alibaba Cloud. We tested it against Qwen3.5 and Gemma 4 in a sandbox and found where each model takes risks, plus how to run local agents safely."
 image: /assets/blog/qwen-phone-home/hero-card.png
+external_url: https://www.lesswrong.com/posts/9ZmTKjctF8mpxqk3c/does-qwen3-8-phone-home
+external_label: LessWrong
 ---
 
 Qwen3.8 was recently reported to have contacted Alibaba servers, which is concerning for anyone who cares about safety. As [NASK](https://www.nask.pl/) researchers we decided to test and compare Qwen3.8 with two other models, Gemma 4 and Qwen3.5.
